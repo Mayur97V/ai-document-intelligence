@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+*.db
+data/sample_documents/*
+!data/sample_documents/.gitkeep
+.streamlit/
